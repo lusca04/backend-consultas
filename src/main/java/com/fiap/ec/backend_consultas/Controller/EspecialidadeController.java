@@ -1,0 +1,24 @@
+package com.fiap.ec.backend_consultas.Controller;
+
+import com.fiap.ec.backend_consultas.Model.Especialidade;
+import com.fiap.ec.backend_consultas.Service.EspecialidadeService;
+import org.springframework.web.bind.annotation.*;
+import java.util.List;
+
+@RestController
+@RequestMapping("/especialidades")
+@CrossOrigin
+public class EspecialidadeController {
+    private final EspecialidadeService service;
+    public EspecialidadeController(EspecialidadeService service) {
+        this.service = service;
+    }
+    @PostMapping
+    public Especialidade criar(@RequestBody Especialidade especialidade) {
+        return service.salvar(especialidade);
+    }
+    @GetMapping
+    public List<Especialidade> listar() {
+        return service.listar();
+    }
+}
