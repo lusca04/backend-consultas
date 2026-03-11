@@ -1,4 +1,4 @@
-package com.fiap.ec.backend_consultas.model;
+package com.fiap.ec.backend_consultas.Model;
 import jakarta.persistence.*;
 import java.time.LocalDate;
 @Entity
