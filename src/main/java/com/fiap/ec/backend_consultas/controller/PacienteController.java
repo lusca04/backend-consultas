@@ -1,6 +1,6 @@
-package com.fiap.ec.backend_consultas.Controller;
-import com.fiap.ec.backend_consultas.Model.Paciente;
-import com.fiap.ec.backend_consultas.Service.PacienteService;
+package com.fiap.ec.backend_consultas.controller;
+import com.fiap.ec.backend_consultas.model.Paciente;
+import com.fiap.ec.backend_consultas.service.PacienteService;
 import org.springframework.web.bind.annotation.*;
 import java.util.List;
 @RestController

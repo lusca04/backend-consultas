@@ -1,6 +1,6 @@
-package com.fiap.ec.backend_consultas.Service;
-import com.fiap.ec.backend_consultas.Model.Paciente;
-import com.fiap.ec.backend_consultas.Repository.PacienteRepository;
+package com.fiap.ec.backend_consultas.service;
+import com.fiap.ec.backend_consultas.model.Paciente;
+import com.fiap.ec.backend_consultas.repository.PacienteRepository;
 import org.springframework.stereotype.Service;
 import java.util.List;
 @Service
