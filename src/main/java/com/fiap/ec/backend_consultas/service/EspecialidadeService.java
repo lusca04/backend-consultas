@@ -6,11 +6,11 @@ import org.springframework.stereotype.Service;
 import java.util.List;
 
 @Service
-public class SpecialisedService {
+public class EspecialidadeService {
 
     private final EspecialidadeRepository repository;
 
-    public SpecialisedService(EspecialidadeRepository repository) {
+    public EspecialidadeService(EspecialidadeRepository repository) {
         this.repository = repository;
     }
 
@@ -25,5 +25,17 @@ public class SpecialisedService {
     public Especialidade buscarPorId(Long id) {
         return repository.findById(id)
                 .orElseThrow(() -> new RuntimeException("Especialidade não encontrada"));
+    }
+
+    public Especialidade atualizar(Long id, Especialidade especialidadeAtualizada) {
+        Especialidade especialidadeExistente = buscarPorId(id);
+        especialidadeExistente.setNome(especialidadeAtualizada.getNome());
+        especialidadeExistente.setDescricao(especialidadeAtualizada.getDescricao());
+        return repository.save(especialidadeExistente);
+    }
+
+    public void deletar(Long id) {
+        Especialidade especialidade = buscarPorId(id);
+        repository.delete(especialidade);
     }
 }
